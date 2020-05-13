@@ -1,11 +1,11 @@
 
-[Home](Home.md)
+[Home](Home)
 
-**Introduction**
+**Python Basics**
 
-[Introduction](Introduction.md)
+[Introduction](Introduction)
 
-[Code Snippets](code-snippets.md)
+[Code Snippets](code-snippets)
 
 **Data Types**
 

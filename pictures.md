@@ -1,1 +1,1 @@
-![List of conda environments](images/conda-list-env.png)
+![List of conda environments](images/conda-list-env.PNG)

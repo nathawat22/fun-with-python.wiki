@@ -1,14 +1,14 @@
 
 [Home](Home)
 
-**Python Basics**
+### Python Basics
 
-[Introduction](Introduction)
+- [Introduction](Introduction)
 
-[Code Snippets](code-snippets)
+- [Code Snippets](code-snippets)
 
-**Data Types**
+### Data Types
 
-**Decision Constructs**
+### Decision Constructs
 
-**Loops**
+### Loops

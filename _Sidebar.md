@@ -14,3 +14,5 @@
 ### Loops
 
 ### Exams
+
+- [Exam - Data Types](test-data-types.md)

@@ -9,6 +9,8 @@
 
 ### Data Types
 
+- [Data Types](data-types)
+
 ### Decision Constructs
 
 ### Loops

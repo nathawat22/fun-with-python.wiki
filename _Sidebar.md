@@ -3,7 +3,7 @@
 
 ### Python Basics
 
-- [Introduction](Introduction)
+- [Introduction](introduction)
 
 - [Code Snippets](code-snippets)
 
@@ -15,5 +15,5 @@
 
 ### Exams
 
-- [Exam - Python Basics](exam-python-basics.md)
-- [Exam - Data Types](test-data-types.md)
+- [Exam - Python Basics](exam-python-basics)
+- [Exam - Data Types](test-data-types)

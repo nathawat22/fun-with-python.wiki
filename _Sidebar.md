@@ -16,4 +16,4 @@
 ### Exams
 
 - [Exam - Python Basics](exam-python-basics)
-- [Exam - Data Types](test-data-types)
+- [Exam - Data Types](exam-data-types)

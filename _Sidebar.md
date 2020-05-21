@@ -12,3 +12,8 @@
 ### Decision Constructs
 
 ### Loops
+
+### Exams
+
+- [Exam - Python Basics](exam-python-basics.md)
+- [Exam - Data Types](test-data-types.md)

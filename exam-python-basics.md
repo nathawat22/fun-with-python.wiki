@@ -1,6 +1,6 @@
-## <div align="center"> Exam : Python Basics
+## Exam : Python Basics
 
-### <div align="center"> Possible points: 100
+### Possible points: 100
 
 #### Problem 1
 

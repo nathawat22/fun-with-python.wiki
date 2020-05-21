@@ -1,6 +1,6 @@
-## <div align="center"> Exam : Data Types
+## Exam : Data Types
 
-### <div align="center"> Possible points: 100
+### Possible points: 100
 
 #### Problem 1
 
